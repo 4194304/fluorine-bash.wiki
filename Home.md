@@ -17,8 +17,8 @@
 
 <h3>Scripts</h3>
 <ul>
-    <li>[calc.sh](https://github.com/4194304/fluorine/wiki/calc.sh)</li>
-    <li>[setinterface.sh](https://github.com/4194304/fluorine/wiki/setinterface.sh)</li>
-    <li>[setdpi.sh](https://github.com/4194304/fluorine/wiki/setdpi.sh)</li>
-    <li>[tint2.sh, jgmenu.sh, and openbox/replace.sh](https://github.com/4194304/fluorine/wiki/Internal-interface-scripts-called-by-setinterface.sh)</li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/calc.sh">calc.sh</a></li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/setinterface.sh">setinterface.sh</a></li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/setdpi.sh">setdpi.sh</a></li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/Internal-interface-scripts-called-by-setinterface.sh">Internal scripts called by setinterface.sh</a></li>
 </ul>
