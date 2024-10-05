@@ -1,4 +1,3 @@
-# Internal interface scripts called by setinterface.sh
 These scripts are responsible for scaling tint2, jgmenu, and openbox.
 
 Please note that replace.sh is found within the openbox folder in ~/.fluorine (so ~/.fluorine/openbox).
