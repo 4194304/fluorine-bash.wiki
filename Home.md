@@ -12,7 +12,7 @@
     <li><a href="https://github.com/4194304/fluorine/wiki/Openbox-Theme-Looks-Off">Openbox theme looks off</a></li>
     <li><a href="https://github.com/4194304/fluorine/wiki/Background-and-a-cursor-(Alpine-Linux)">Background and a cursor (Alpine Linux)</a></li>
     <li><a href="https://github.com/4194304/fluorine/wiki/Wrong-Display-Scale">Wrong Display Scale</a></li>
-    <li>Scaling sidebar icons in Thunar</li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/Scaling-of-sidebar-icons-in-Thunar">Scaling sidebar icons in Thunar</a></li>
 </ul>
 
 <h3>Scripts</h3>
