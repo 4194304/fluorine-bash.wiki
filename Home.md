@@ -9,9 +9,9 @@
 
 <h3>Common Issues</h3>
 <ul>
-    <li>Openbox theme looks off</li>
-    <li>Background and a cursor (Alpine Linux)</li>
-    <li>Wrong display scale</li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/Openbox-Theme-Looks-Off">Openbox theme looks off</a></li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/Background-and-a-cursor-(Alpine-Linux)">Background and a cursor (Alpine Linux)</a></li>
+    <li><a href="https://github.com/4194304/fluorine/wiki/Wrong-Display-Scale">Wrong Display Scale</a></li>
     <li>Scaling sidebar icons in Thunar</li>
 </ul>
 
